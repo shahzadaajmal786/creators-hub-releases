@@ -1,6 +1,1 @@
-{
-  "version": "1.1.5",
-  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
-  "sha256": "863179d7f29d108046bb582c8a1d2496c5552926c63ac715e610d28d46f2684f",
-  "notes": "Telegram heavy system \u2014 queue, auto retry, live status, proxy rasta"
-}
+{"notes":"Telegram relay rasta — ISP block ka mustaqil hal","sha256":"2399f229b137ae954bda18a8f3059ed1391ff37d0be014691bb5f2435844462e","updateZipUrl":"https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip","version":"1.1.6"}
