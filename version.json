@@ -1,1 +1,6 @@
-{"notes":"Naya structure: Muse pages aur Taplot Hub hata diye, Chromes unlimited, har video ka number, foran sheet + Telegram","sha256":"1cd24510b1ca3ffc820836e9bc03a34a73dd508d48d17edd5cc592e8141ff366","updateZipUrl":"https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip","version":"1.2.0"}
+{
+ "notes": "Memory Book aur Telegram system hata diye \u2014 EXE ab sirf upload + foran sheet",
+ "sha256": "ed4fc8218e512bac74cd31d7e0a348af31ddaf9f440a394bd624960b5d4c5064",
+ "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
+ "version": "1.2.1"
+}
