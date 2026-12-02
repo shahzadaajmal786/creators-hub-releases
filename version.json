@@ -1,6 +1,6 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.4",
   "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
-  "sha256": "9db67e46fd29c7f381ef04313e5f225995935927cb2eca6f093785c9f0ab9d0d",
-  "notes": "Telegram bot menu buttons"
+  "sha256": "3bd6eeaba0a2c51e26f43db2c87dd4ee73df61bb5ec82b449aa37560e92bbd3c",
+  "notes": "SA Marketplace Pro style buttons, owner Muse model mazboot"
 }
