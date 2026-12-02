@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
-  "sha256": "3bd6eeaba0a2c51e26f43db2c87dd4ee73df61bb5ec82b449aa37560e92bbd3c",
-  "notes": "SA Marketplace Pro style buttons, owner Muse model mazboot"
+  "sha256": "863179d7f29d108046bb582c8a1d2496c5552926c63ac715e610d28d46f2684f",
+  "notes": "Telegram heavy system \u2014 queue, auto retry, live status, proxy rasta"
 }
