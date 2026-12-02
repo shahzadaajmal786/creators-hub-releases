@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
-  "sha256": "d9469a60fc142413a58c547efcb64ab3f38350fe03bfb8cee48ec6903867b040",
-  "notes": "Update system SA Marketplace wala — chhota update package"
+  "sha256": "9db67e46fd29c7f381ef04313e5f225995935927cb2eca6f093785c9f0ab9d0d",
+  "notes": "Telegram bot menu buttons"
 }
