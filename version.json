@@ -1,6 +1,6 @@
 {
- "version": "1.2.3",
+ "version": "1.2.4",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "3ae6aa0d3d47265ced105ed6e73cf738f01617f40152466715b3ca996a24c4b2",
- "notes": "Auto Scan — login hue accounts ke naam ab khud aa jayenge, haath se likhna khatam"
+ "sha256": "09d8e126d2f3dcfe0b7979e45c4c6dc9231091cfebe71e0704d86e2c2cd2a809",
+ "notes": "SnackVideo + X platforms add — aur sheet wala masla theek: har LIVE upload ki row ab foran default sheet mein jayegi"
 }
