@@ -1,6 +1,6 @@
 {
- "notes": "Memory Book aur Telegram system hata diye \u2014 EXE ab sirf upload + foran sheet",
- "sha256": "ed4fc8218e512bac74cd31d7e0a348af31ddaf9f440a394bd624960b5d4c5064",
+ "version": "1.2.2",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "version": "1.2.1"
+ "sha256": "028d229fd17c2e91aca2d5baf88145969141e1b226dcb771ad36547264fe969f",
+ "notes": "Human Mode — accounts ab insan ki tarah khud active rehte hain (feed, videos, kabhi like, break)"
 }
