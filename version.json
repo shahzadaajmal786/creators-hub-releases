@@ -1,6 +1,6 @@
 {
- "version": "1.2.4",
+ "version": "1.2.5",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "09d8e126d2f3dcfe0b7979e45c4c6dc9231091cfebe71e0704d86e2c2cd2a809",
- "notes": "SnackVideo + X platforms add — aur sheet wala masla theek: har LIVE upload ki row ab foran default sheet mein jayegi"
+ "sha256": "ac993b95c2f8631dce15b904b752c6231e6ada01cb5ba87824101b7bec504c00",
+ "notes": "Safai + mazbooti: dead Inbox system, purana Muse Login setup step aur bekar settings khatam; Auto Scan ke liye TikTok/X fallback raste; Records par kamai ($) likhne ki jagah — Dashboard ki kul kamai ab asal hogi; upload engine ki khamosh ghaltiyan ab log hongi; Clipping page par Refresh button."
 }
