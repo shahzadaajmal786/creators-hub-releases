@@ -1,6 +1,6 @@
 {
- "version": "1.2.2",
+ "version": "1.2.3",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "028d229fd17c2e91aca2d5baf88145969141e1b226dcb771ad36547264fe969f",
- "notes": "Human Mode — accounts ab insan ki tarah khud active rehte hain (feed, videos, kabhi like, break)"
+ "sha256": "3ae6aa0d3d47265ced105ed6e73cf738f01617f40152466715b3ca996a24c4b2",
+ "notes": "Auto Scan — login hue accounts ke naam ab khud aa jayenge, haath se likhna khatam"
 }
