@@ -1,6 +1,6 @@
 {
- "version": "1.3.1",
+ "version": "1.3.2",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "fe9b9385ddb5248633a0589ac490ee54543bf9cfeb5c0945e74c8de2192babef",
- "notes": "v1.3.1: Dragons wala background hata diya, app ab halki aur tez"
+ "sha256": "5882241a434789394e11414c96b553a0543511e8c33f54ce82a560b78cd4b02a",
+ "notes": "v1.3.2: Dark theme mein har likhai ab saaf safed/roshan, emoji icons theek"
 }
