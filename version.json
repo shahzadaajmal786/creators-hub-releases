@@ -1,6 +1,6 @@
 {
- "version": "1.2.6",
+ "version": "1.2.7",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "b14e7caba6c972fea0bf3038ca40370bfecf6b5d90b139d63e9d69a8a355cbfe",
- "notes": "Ultra mazboot: koi bhi upload/scan khamoshi se fail nahi hoga. Editing (ffmpeg) aur Taplot poori tarah khatam — app sirf aap ki di hui videos upload karta hai. Ek video kabhi do dafa post nahi hogi (pehle account page check), sirf NAYA live link record hota hai. Unlimited accounts + unlimited Google Sheets (har account apni sheet mein). Naya Errors page (Retry button), Dashboard par health check, watch folder, duplicate guard, roz ki had + waqfa, caption templates, DB backup/restore, CSV export, tray notifications, crash recovery."
+ "sha256": "be4c786afefbadbc243820840d9011a9fb8dcf81c31666c35e8cd07ebeae89ad",
+ "notes": "Fix release: buttons ka hover theek (text kabhi gum nahi), saara text saaf parhne layak. 'AI Videos' ab 'Uploads' — video chuno, account chuno, 'Abhi Upload Karo'. App ab KABHI naya tab nahi kholti, tab band / minimize nahi karti — aap ke khule TikTok/YouTube/Instagram/Facebook tabs mein hi kaam. YouTube 'login nahi mila' ki ghalat khabar khatam (45 sec tak intezaar), Instagram ka + (New post) icon ab mil jata hai. Auto scan aur Warmup mein platforms chunne ka popup; warmup saare tabs ek saath, ginti sirf asal chali video / asal like par. Queue foran update hoti hai, 10 min atki job khud 'Check karo'. Har step ke kai tareeqe + same tab reload; fail job 15 min baad khud dobara (3 dafa)."
 }
