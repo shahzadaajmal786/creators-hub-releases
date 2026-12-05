@@ -1,6 +1,6 @@
 {
- "version": "1.2.8",
+ "version": "1.2.9",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "403aa99e358715d4a35af935da420b0eaf4aa68b26be0bd678c2ecdd0d154bbe",
- "notes": "v1.2.8: YouTube upload ab 100% hone tak tab ko haath nahi lagati (Upload interrupted khatam, khud Resume), login Studio ke page se pehchana jata hai; Instagram 'Select from computer' file khud; har platform par file lagane ke 3 tareeqe. Ginti sachi: live sirf link ke saath, Dashboard = Aaj Ka Kaam = Queue. Warmup apne page par: har video aakhir tak, har platform par bilkul N (ya random range), account ki category ki videos, like % aur comment list. Records/Calendar fixes. 'Creator: Shahzada Ajmal' + nayi DP. 3D dragons background (on/off + quality). Welcome splash video (Skip/mute). Google Drive + Sheets login (Drive se video)."
+ "sha256": "f7d5d938cf0d8fece3ad70edee83323e29c0b901060e14db70f8cad72ea749a7",
+ "notes": "Chrome tabs ab gayab nahi hote (restart/update ke baad khud wapas), account delete theek, Errors aur Upload history saaf karne ke buttons"
 }
