@@ -1,6 +1,6 @@
 {
- "version": "1.3.6",
+ "version": "1.3.7",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "a8c175477957fe14370ab5d8b6018bd511272d5e4152ab343b2f1c3ca79ed9ca",
- "notes": "v1.3.6: Accounts → '📥 (2) PC mein pehle se bani Chrome profile laao' — normal Chrome ki login wali profile (Gmail, TikTok, YouTube, extensions, apni proxy samait) app mein MOVE hoti hai: copy + tasdeeq, phir normal Chrome ki list se hat jati hai; asal folder mitaya nahi jata (Backups mein) aur '↩ Undo import' se wapas. Sirf copy ke waqt normal Chrome band karna hai. Imported account par app koi proxy nahi lagati. Har account ka roz ka backup (logins / cookies, extensions, tabs list — cache nahi), update ke waqt bhi; aakhri 3 rakhe jate hain; '♻ Backup se wapas laao'. EXE khulte hi har account ka Chrome aur tabs SAAMNE khulte hain aur phir kabhi band nahi hote (rotation khatam); fail ho to bar bar window nahi aati."
+ "sha256": "fd5590d182bc8958831cd745b7749fd320c64721b143e1d60749309ac61ab9fa",
+ "notes": "v1.3.7: PC ki Chrome profile import ab tab bhi hota hai jab baqi Chrome chal raha ho — sirf JO profile laani hai (jaise Profile 4) us ki saari windows band karo, 10 second ruko, '🔄 Dobara dekho' → Import. Baqi profiles chalti rahein; app Chrome ko kabhi band / kill nahi karti. Chrome chal raha ho to profile Chrome ki list se tab hategi jab normal Chrome ek dafa poora band hoga (app khud karti hai) — tab tak us profile ko Chrome ke menu se NA kholna. Undo bhi Chrome chalte waqt hota hai."
 }
