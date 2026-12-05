@@ -1,6 +1,6 @@
 {
- "version": "1.3.0",
+ "version": "1.3.1",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "3f732db033c656c125ea654e82998dc1dcc61e55a3f8d2df83741d327f0f6ca4",
- "notes": "v1.3.0: Account health (hara/peela/laal), views graph + best clip + target/streak, search & filters, Dark/Light theme + bara font + Inter font, Urdu/English, shortcut keys, notification bell, drag & drop, draft, apni thumbnail, pehla comment + pin (usi tab mein), Posted folder + safai, pause/archive/avatar/checklist/umar, login alert, milestones + girawat warning, Excel, kamai andaza, hashtag report, live links copy, undo, settings export/import, net slow mode, RAM saver (sirf priority — tab kabhi band nahi), rollback, crash report. Kamiyan theek ki: crash ke baad double comment nahi (DB marker: pending → posted → pinned, pehle live comments check), comment/pin/thumbnail ke mazboot selectors (aria/role/data-e2e/English+Urdu+Hindi/icon + self-heal + saaf log), 🧪 Live Test (kuch post nahi, sirf khule tabs), English switch mukammal (har label/button/tooltip/dialog/notification), EXE par version info + manifest (SmartScreen: More info → Run anyway)."
+ "sha256": "fe9b9385ddb5248633a0589ac490ee54543bf9cfeb5c0945e74c8de2192babef",
+ "notes": "v1.3.1: Dragons wala background hata diya, app ab halki aur tez"
 }
