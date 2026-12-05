@@ -1,6 +1,6 @@
 {
- "version": "1.3.3",
+ "version": "1.3.4",
  "updateZipUrl": "https://raw.githubusercontent.com/shahzadaajmal786/creators-hub-releases/main/CreatorsHub-Update.zip",
- "sha256": "41dc589cfebcef72db90593db73b50d7bd72bf4f97107b1f116b16265b66a3c4",
- "notes": "v1.3.3: Warmup page par Comments list mein ab har comment ka poora text dikhta hai (pehle sirf tick), lamba comment agli line par"
+ "sha256": "52501f384465714c400c299e807d9f8bd4abf9bff5df26e649a9f08546571c6c",
+ "notes": "v1.3.4: Live Test aur pehla comment — YouTube /watch par comments tak khud scroll (comment box ab milta hai), /shorts/ par chalti short ka comments panel khol kar dekhta hai (Live Test baad mein band kar deta hai, kuch likha / post nahi). Thumbnail ab sirf YouTube Studio par dhoonda jata hai (youtube.com par ghalat hara band). TikTok feed aur Instagram icon ke saaf messages."
 }
